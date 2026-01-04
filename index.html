@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC Builds - Simple Tools for Real People</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #000;
+        }
+        
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .products {
+            padding: 60px 0;
+            background: #fafafa;
+        }
+        
+        .products h2 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .product-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #e5e5e5;
+        }
+        
+        .product-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #000;
+        }
+        
+        .product-card p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .status {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 4px 12px;
+            background: #f0f0f0;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .status.available {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+        
+        .contact {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .contact h2 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .contact p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .contact a {
+            color: #000;
+            text-decoration: none;
+            font-size: 18px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 2px;
+        }
+        
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .footer-links {
+            margin-bottom: 20px;
+        }
+        
+        .footer-links a {
+            color: #666;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        
+        .footer-links a:hover {
+            color: #000;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">JC Builds</div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <h1>Simple tools that help people stay on track</h1>
+            <p>Independent software studio creating lightweight productivity and accountability tools.</p>
+        </div>
+    </section>
+    
+    <section class="products">
+        <div class="container">
+            <h2>Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>Commission Tracker</h3>
+                    <p>A simple web tool for real estate agents to track deals, commissions, and monthly income without spreadsheets.</p>
+                    <span class="status available">Available</span>
+                </div>
+                
+                <div class="product-card">
+                    <h3>In Tandem</h3>
+                    <p>A lightweight couples app that helps partners stay accountable to shared habits through photo check-ins and weekly goals.</p>
+                    <span class="status">In Development</span>
+                </div>
+                
+                <div class="product-card">
+                    <h3>GLP-1 Muscle Loss Calculator</h3>
+                    <p>An educational calculator that helps users understand factors associated with muscle loss while using GLP-1 medications.</p>
+                    <span class="status">In Development</span>
+                </div>
+                
+                <div class="product-card">
+                    <h3>Proof Shot</h3>
+                    <p>A photo-based accountability app for individuals or small groups to log daily actions and stay consistent with goals.</p>
+                    <span class="status">In Development</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Questions or support? Reach out anytime.</p>
+            <a href="mailto:jtown42@live.com">jtown42@live.com</a>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="refund.html">Refund Policy</a>
+            </div>
+            <p>&copy; 2026 Justin Chestang. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
